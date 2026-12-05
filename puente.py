@@ -13,7 +13,8 @@
 # Acciones válidas (v1):
 #   spotify_buscar, youtube_buscar, abrir_tiktok, abrir_instagram,
 #   subir_volumen, bajar_volumen, tomar_foto, grabar_video,
-#   encontrar_telefono, abrir_calculadora, abrir_maps_casa
+#   encontrar_telefono, abrir_calculadora, abrir_maps_casa, poner_alarma,
+#   pausa_reproducir, siguiente_cancion, cancion_anterior, abrir_maps, buscar_google
 
 import json
 import os
@@ -35,6 +36,12 @@ ACCIONES_VALIDAS = {
     "encontrar_telefono",
     "abrir_calculadora",
     "abrir_maps_casa",
+    "poner_alarma",
+    "pausa_reproducir",
+    "siguiente_cancion",
+    "cancion_anterior",
+    "abrir_maps",
+    "buscar_google",
 }
 
 
